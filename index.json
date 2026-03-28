@@ -1,0 +1,276 @@
+{
+  "name": "Nik's Repo",
+  "version": "1.0.0",
+  "scrapers": [
+
+    {
+      "id": "streamflix",
+      "name": "StreamFlix",
+      "description": "Direct links via StreamFlix API — English & Hindi",
+      "version": "1.0.0",
+      "author": "Nik",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "providers/streamflix.js",
+      "enabled": true,
+      "formats": ["mkv"],
+      "logo": "https://streamflix.app/assets/images/logo-text-148x72.png",
+      "contentLanguage": ["en", "hin"]
+    },
+
+    {
+      "id": "moviebox",
+      "name": "MovieBox",
+      "description": "MovieBox streaming — English, Hindi, Tamil, Telugu (DASH + MP4)",
+      "version": "1.1.0",
+      "author": "Nik",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "providers/moviebox.js",
+      "enabled": true,
+      "formats": ["mp4", "mpd"],
+      "logo": "https://moviebox.ph/favicon.ico",
+      "contentLanguage": ["en", "hin", "tam", "tel", "mar"]
+    },
+
+    {
+      "id": "hdhub4u",
+      "name": "HDHub4u",
+      "description": "Direct links from HDHub4u — English & Hindi",
+      "version": "1.1.0",
+      "author": "Nik",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "providers/hdhub4u.js",
+      "enabled": true,
+      "formats": ["mkv", "mp4"],
+      "logo": "https://new3.hdhub4u.fo/wp-content/uploads/2021/05/hdhub4ulogo.png",
+      "contentLanguage": ["en", "hin"]
+    },
+
+    {
+      "id": "moviesmod",
+      "name": "MoviesMod",
+      "description": "Movies and TV from MoviesMod with multiple quality options",
+      "version": "1.0.1",
+      "author": "Nik",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "providers/moviesmod.js",
+      "enabled": true,
+      "formats": ["mkv"],
+      "logo": "https://moviesmod.plus/wp-content/uploads/2022/10/moviesmod.png",
+      "contentLanguage": ["en", "hin"]
+    },
+
+    {
+      "id": "castle",
+      "name": "Castle",
+      "description": "Multi-language provider — English, Hindi, Tamil, Telugu, Malayalam, Kannada & Marathi",
+      "version": "1.0.0",
+      "author": "Nik",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "providers/castle.js",
+      "enabled": true,
+      "formats": ["mp4", "m3u8"],
+      "logo": "https://static.hbayy.com/simple-blog-13/prod/_nuxt/big-logo.DESZ4mBj.png",
+      "contentLanguage": ["en", "hin", "tam", "tel", "ml", "kn", "mar"]
+    },
+
+    {
+      "id": "cinemacity",
+      "name": "CinemaCity",
+      "description": "CinemaCity — Multi-Language including Hindi",
+      "version": "1.0.0",
+      "author": "Nik",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "providers/cinemacity.js",
+      "enabled": true,
+      "formats": ["mp4"],
+      "logo": "https://cinemacity.cc/favicon.ico",
+      "contentLanguage": ["en", "hin", "tam", "tel", "mar"]
+    },
+
+    {
+      "id": "dooflix",
+      "name": "DooFlix",
+      "description": "Fast streaming with direct TMDB integration — English & Hindi",
+      "version": "1.0.0",
+      "author": "Nik",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "providers/dooflix.js",
+      "enabled": true,
+      "formats": ["m3u8"],
+      "logo": "https://panel.watchkaroabhi.com/assets/images/logo.png",
+      "contentLanguage": ["en", "hin"]
+    },
+
+    {
+      "id": "vixsrc",
+      "name": "Vixsrc",
+      "description": "Vixsrc M3U8 streaming with auto quality selection",
+      "version": "1.0.0",
+      "author": "Nik",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "providers/vixsrc.js",
+      "enabled": true,
+      "logo": "https://vixsrc.to/favicon.ico",
+      "contentLanguage": ["en"]
+    },
+
+    {
+      "id": "vidlink",
+      "name": "Vidlink",
+      "description": "Vidlink streaming with encrypted TMDB ID support",
+      "version": "1.0.0",
+      "author": "Nik",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "providers/vidlink.js",
+      "enabled": true,
+      "formats": ["m3u8", "mp4"],
+      "logo": "https://vidlink.pro/favicon.ico",
+      "contentLanguage": ["en"]
+    },
+
+    {
+      "id": "vidnest",
+      "name": "Vidnest",
+      "description": "Vidnest streaming with encrypted AES-GCM sources",
+      "version": "1.0.0",
+      "author": "Nik",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "providers/vidnest.js",
+      "enabled": true,
+      "formats": ["mp4", "m3u8"],
+      "logo": "https://vidnest.fun/favicon.ico",
+      "contentLanguage": ["en"]
+    },
+
+    {
+      "id": "showbox",
+      "name": "ShowBox",
+      "description": "ShowBox streaming with multiple quality options",
+      "version": "1.0.0",
+      "author": "Nik",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "providers/showbox.js",
+      "enabled": true,
+      "formats": ["mp4", "mkv"],
+      "logo": "https://raw.githubusercontent.com/tapframe/nuvio-providers/main/Assets/Logo-2.png",
+      "contentLanguage": ["en"]
+    },
+
+    {
+      "id": "netmirror",
+      "name": "NetMirror",
+      "description": "Streaming links from NetMirror (disabled on iOS)",
+      "version": "1.0.2",
+      "author": "Nik",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "providers/netmirror.js",
+      "enabled": true,
+      "logo": "https://net22.cc/favicon.ico",
+      "contentLanguage": ["en"],
+      "disabledPlatforms": ["ios"],
+      "supportsExternalPlayer": false
+    },
+
+    {
+      "id": "animekai",
+      "name": "AnimeKai",
+      "description": "AnimeKai — anime movies and TV episodes",
+      "version": "1.1.0",
+      "author": "Nik",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "providers/animekai.js",
+      "enabled": true,
+      "limited": true,
+      "logo": "https://animekai.to/assets/uploads/37585a39fe8c8d8fafaa2c7bfbf5374ecac859ea6a0288a6da2c61f5.png",
+      "contentLanguage": ["en"]
+    },
+
+    {
+      "id": "animepahe",
+      "name": "AnimePahe",
+      "description": "AnimePahe Sub/Dub anime streaming",
+      "version": "1.0.0",
+      "author": "Nik",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "providers/animepahe.js",
+      "enabled": true,
+      "formats": ["m3u8"],
+      "logo": "https://animepahe.si/favicon.ico",
+      "contentLanguage": ["en"]
+    },
+
+    {
+      "id": "vidnest-anime",
+      "name": "VidnestAnime",
+      "description": "Vidnest anime with TMDB→AniList mapping — Sub/Dub + Hindi dub support",
+      "version": "1.0.0",
+      "author": "Nik",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "providers/vidnest-anime.js",
+      "enabled": true,
+      "limited": true,
+      "formats": ["m3u8"],
+      "logo": "https://vidnest.fun/favicon.ico",
+      "contentLanguage": ["en", "hin", "ja"],
+      "notes": "Automatically maps TMDB IDs to AniList. Supports sub/dub including Hindi dub."
+    },
+
+    {
+      "id": "allmovieland",
+      "name": "AllMovieLand",
+      "description": "AllMovieLand with multi-language support including Hindi",
+      "version": "1.0.0",
+      "author": "Nik",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "providers/allmovieland.js",
+      "enabled": true,
+      "formats": ["m3u8"],
+      "logo": "https://allmovieland.you/logo.png",
+      "contentLanguage": ["en", "hin", "tam", "tel"]
+    },
+
+    {
+      "id": "videasy",
+      "name": "VIDEASY",
+      "description": "VideoEasy streaming — multi-language including Hindi (may be slow)",
+      "version": "1.0.0",
+      "author": "Nik",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "providers/videasy.js",
+      "enabled": false,
+      "limited": true,
+      "formats": ["m3u8", "mp4", "mkv"],
+      "logo": "https://www.videasy.net/logo.png",
+      "contentLanguage": ["en", "hin", "de", "it", "fr", "es", "pt"]
+    },
+
+    {
+      "id": "uhdmovies",
+      "name": "UHDMovies",
+      "description": "UHD Movies with multiple resolution options (best for 4K content)",
+      "version": "1.2.0",
+      "author": "Nik",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "providers/uhdmovies.js",
+      "enabled": true,
+      "formats": ["mkv"],
+      "logo": "https://uhdmovies.rip/wp-content/uploads/2021/03/cropped-output-onlinepngtools-1-32x32.png",
+      "contentLanguage": ["en"]
+    },
+
+    {
+      "id": "4khdhub",
+      "name": "4KHDHub",
+      "description": "4KHDHub direct links — great for 4K quality",
+      "version": "1.0.2",
+      "author": "Nik",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "providers/4khdhub.js",
+      "enabled": true,
+      "formats": ["mkv"],
+      "logo": "https://4khdhub.fans/favicon.ico",
+      "contentLanguage": ["en"]
+    }
+
+  ]
+}
